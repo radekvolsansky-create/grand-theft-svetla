@@ -16,4 +16,4 @@ Windows může ukázat „Systém Windows ochránil váš počítač“, protož
 
 ## Zdroje
 
-Mapová data © přispěvatelé OpenStreetMap (ODbL). Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Vytvořeno v Godot Engine.
+Mapová data © přispěvatelé OpenStreetMap (ODbL). Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Vzhled fasád kreslen podle snímků přispěvatelů Mapillary (CC BY-SA). Vytvořeno v Godot Engine.
