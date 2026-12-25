@@ -1,6 +1,6 @@
 # Grand Theft Světlá
 
-Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sázavou, Příseka, Praha a zmenšený ostrov Phuket, k tomu skoro sedmdesát miniher. Česky namluvená, zdarma, bez reklam a bez nákupů.
+Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sázavou, Příseka, Praha a zmenšený ostrov Phuket, k tomu přes sedmdesát miniher. Česky namluvená, zdarma, bez reklam a bez nákupů.
 
 | | | |
 |---|---|---|
@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 3.0 Camulus** (25. 12. 2026)
+**Aktuální verze: 3.2 Svarog** (25. 12. 2026)
 
 ## Stáhnout
 
@@ -29,7 +29,7 @@ Windows může ukázat „Systém Windows ochránil váš počítač“, protož
 
 **Praha** (jede se tam vlakem) – řidič tramvaje, balón, šlapadla, loutky, trdelník, holubi, hodiny na radnici, golem, bludiště a další. Mezi městem a letištěm létá vrtulník.
 
-**Phuket** (letí se tam letadlem s přestupem v Dauhá) – krmení a koupání slonů, ryby z dlouhé loďky, giboni, ovocný trh, dílna na auta a vrtulník u domu.
+**Phuket** (letí se tam letadlem s přestupem v Dauhá) – krmení a koupání slonů, ryby z dlouhé loďky, giboni, ovocný trh, padák za lodí v Patongu, surf v Karonu, tuk-tuk taxi v Phuket Town, želvičky v Rawai, zvonky u Velkého Buddhy, dílna na auta a vrtulník u domu.
 
 **A k tomu** – výlet do lidského těla a do vesmíru, pejsek, oblékání, vlastní auta a jejich ladění, noc se světly.
 
@@ -62,6 +62,8 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **3.2 Svarog** – pět nových úkolů po celém Phuketu: padák, surf, tuk-tuk taxi, želvičky a zvonky
+- **3.1 Nirrti** – navigace zná cestu až k domu a před nádraží
 - **3.0 Camulus** – větší cedule navigace, nápověda se při startu neukazuje (na počítači F1)
 - **2.9 Olokun** – ruční brzda opravdu brzdí a po driftu auto hned zrychluje
 - **2.8 Kali** – sloni, ryby, giboni a ovocný trh na Phuketu, vrtulník u domu, dílna, zajímavější silnice, mluvená navigace, ovladatelný drift, teleport i s autem, psaní zpráv na telefonu
