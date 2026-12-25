@@ -1,0 +1,46 @@
+{
+ "base": "1.0",
+ "version": 60,
+ "name": "3.7.2 Heru",
+ "note": "Realistický vzhled pro silná PC, okna i na nízké kvalitě, test výkonu jde na mobilu zavřít",
+ "pc": {
+  "full": {
+   "parts": [
+    "pc_1.0_full.pck.0",
+    "pc_1.0_full.pck.1",
+    "pc_1.0_full.pck.2"
+   ],
+   "size": 213776708,
+   "sha256": "573ae6f63a0405f0c1d1527ecac39ada46fb8a82129f29868fe9fe26192c378c"
+  },
+  "patch": {
+   "parts": [
+    "pc_60_patch.pck.0",
+    "pc_60_patch.pck.1",
+    "pc_60_patch.pck.2"
+   ],
+   "size": 218815808,
+   "sha256": "1e91d4eb8517918b70347dbc4d427ffdba676329d77d90b6fac8c3ced87e1586"
+  }
+ },
+ "android": {
+  "full": {
+   "parts": [
+    "android_1.0_full.pck.0",
+    "android_1.0_full.pck.1",
+    "android_1.0_full.pck.2"
+   ],
+   "size": 213776708,
+   "sha256": "573ae6f63a0405f0c1d1527ecac39ada46fb8a82129f29868fe9fe26192c378c"
+  },
+  "patch": {
+   "parts": [
+    "android_60_patch.pck.0",
+    "android_60_patch.pck.1",
+    "android_60_patch.pck.2"
+   ],
+   "size": 218815808,
+   "sha256": "1e91d4eb8517918b70347dbc4d427ffdba676329d77d90b6fac8c3ced87e1586"
+  }
+ }
+}
