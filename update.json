@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 60,
- "name": "3.7.2 Heru",
- "note": "Realistický vzhled pro silná PC, okna i na nízké kvalitě, test výkonu jde na mobilu zavřít",
+ "version": 61,
+ "name": "3.7.3 Heru",
+ "note": "Realistický vzhled i pro Android a SteamOS, oprava pádu při jeho zapnutí",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_60_patch.pck.0",
-    "pc_60_patch.pck.1",
-    "pc_60_patch.pck.2"
+    "pc_61_patch.pck.0",
+    "pc_61_patch.pck.1",
+    "pc_61_patch.pck.2"
    ],
-   "size": 218815808,
-   "sha256": "1e91d4eb8517918b70347dbc4d427ffdba676329d77d90b6fac8c3ced87e1586"
+   "size": 218818176,
+   "sha256": "00169ffe04d48d7808b4ef71ccf9e4bf610b9418b294b7d5a93fa0a0e2cd7997"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_60_patch.pck.0",
-    "android_60_patch.pck.1",
-    "android_60_patch.pck.2"
+    "android_61_patch.pck.0",
+    "android_61_patch.pck.1",
+    "android_61_patch.pck.2"
    ],
-   "size": 218815808,
-   "sha256": "1e91d4eb8517918b70347dbc4d427ffdba676329d77d90b6fac8c3ced87e1586"
+   "size": 218818176,
+   "sha256": "00169ffe04d48d7808b4ef71ccf9e4bf610b9418b294b7d5a93fa0a0e2cd7997"
   }
  }
 }
