@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 2.8 Kali** (25. 12. 2026)
+**Aktuální verze: 2.9 Olokun** (25. 12. 2026)
 
 ## Stáhnout
 
@@ -62,6 +62,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **2.9 Olokun** – ruční brzda opravdu brzdí a po driftu auto hned zrychluje
 - **2.8 Kali** – sloni, ryby, giboni a ovocný trh na Phuketu, vrtulník u domu, dílna, zajímavější silnice, mluvená navigace, ovladatelný drift, teleport i s autem, psaní zpráv na telefonu
 - **2.7 Bastet** – teleporty se odemykají objevováním
 - **2.6 Moloc** – hudba v menu a ve hře
