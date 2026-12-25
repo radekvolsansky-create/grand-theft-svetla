@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 3.7.3 Heru** (25. 12. 2026)
+**Aktuální verze: 3.7.4 Heru** (25. 12. 2026)
 
 ## Stáhnout
 
@@ -62,6 +62,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **3.7.4 Heru** – hladší hrany na telefonech a tabletech, realistický vzhled je pro slabší zařízení mnohem lehčí a na telefonech má opravené stíny
 - **3.7.3 Heru** – realistický vzhled světa jde zapnout i na Androidu a SteamOS a jeho zapnutí už neshodí hru
 - **3.7.2 Heru** – nový realistický vzhled světa (Nastavení → Podrobné nastavení grafiky). Domy mají okna i na nízké kvalitě, na telefonech je nízká kvalita rychlejší a Test výkonu jde zavřít dotykem
 - **3.7 Heru** – město v dálce se kreslí jednodušeji, takže hra běží rychleji. V nastavení je nový Test výkonu, který zjistí, co na tvém zařízení brzdí
