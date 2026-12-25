@@ -1,6 +1,15 @@
 # Grand Theft Světlá
 
-Kreslená hra pro děti: Světlá nad Sázavou, Příseka a Praha, přes padesát miniher.
+Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sázavou, Příseka, Praha a zmenšený ostrov Phuket, k tomu skoro sedmdesát miniher. Česky namluvená, zdarma, bez reklam a bez nákupů.
+
+| | | |
+|---|---|---|
+| ![Náměstí](obrazky/namesti.jpg) | ![Praha](obrazky/staromak.jpg) | ![Phuket](obrazky/phuket_plaz.jpg) |
+| Světlá nad Sázavou | Praha | Phuket |
+| ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
+| Motokáry a drift | Dům s bazénem | Sloní domov |
+
+**Aktuální verze: 2.8 Kali** (25. 12. 2026)
 
 ## Stáhnout
 
@@ -10,14 +19,58 @@ Kreslená hra pro děti: Světlá nad Sázavou, Příseka a Praha, přes padesá
 | **Steam Deck / Linux** | [instalátor (ZIP)](https://github.com/radekvolsansky-create/grand-theft-svetla/raw/main/instalator/Grand_Theft_Svetla_instalator_SteamOS.zip) – rozbalit a spustit `Grand_Theft_Svetla.x86_64` |
 | **Android** | [instalátor (APK)](https://github.com/radekvolsansky-create/grand-theft-svetla/raw/main/instalator/Grand_Theft_Svetla_instalator.apk) |
 
-Při prvním spuštění si hra stáhne zbytek (asi 210 MB, nejlíp přes wifi). Nové verze si pak stahuje sama.
+Při prvním spuštění si hra stáhne zbytek (asi 350 MB, nejlíp přes wifi). Nové verze si pak stahuje sama.
 
 Windows může ukázat „Systém Windows ochránil váš počítač“, protože program není podepsaný: *Další informace → Přesto spustit*.
 
-## Hraní spolu
+## Co se dá dělat
 
-Kdo hru zapne a je připojený k internetu, potká ve stejném městě ostatní hráče. Není tam chat ani přihlašování, jména jsou jen vymyšlená (Ježek 42). Přes veřejné MQTT servery se posílá jen poloha postavy ve hře, oblečení a auto. Vypnout se to dá v Nastavení: *Hrát spolu s ostatními po internetu*.
+**Světlá a Příseka** – fotbal, hokej, motokáry, závodní okruh, drift, hasiči, policie, kartonáž, sklárny, školka a škola, traktor, lyže a boby na Kadlečáku, benzínka, myčka, tuning aut, zahrada a útěk z věznice.
+
+**Praha** (jede se tam vlakem) – řidič tramvaje, balón, šlapadla, loutky, trdelník, holubi, hodiny na radnici, golem, bludiště a další. Mezi městem a letištěm létá vrtulník.
+
+**Phuket** (letí se tam letadlem s přestupem v Dauhá) – krmení a koupání slonů, ryby z dlouhé loďky, giboni, ovocný trh, dílna na auta a vrtulník u domu.
+
+**A k tomu** – výlet do lidského těla a do vesmíru, pejsek, oblékání, vlastní auta a jejich ladění, noc se světly.
+
+## Ovládání
+
+| | Klávesnice | Telefon |
+|---|---|---|
+| Chůze, řízení | WASD nebo šipky | kolečko vlevo, v autě PLYN a BRZDA |
+| Nastoupit, mluvit, použít | E | tlačítko E |
+| Běh / nitro | Shift | Sprint / NITRO |
+| Skok / ruční brzda | mezerník | Skok / Ruční brzda |
+| Seznam miniher | M | MENU |
+| Mapa | Tab | Mapa |
+| Napsat ostatním | Enter | bublina nahoře |
+| Menu | Esc | MENU |
+
+Funguje i ovladač (PlayStation, Xbox, Steam Deck).
+
+- **Drift:** když auto v zatáčce ujede, volantem držíš úhel. Pustíš volant a auto se srovná.
+- **Teleport:** v nové hře se místa odemykají tím, že je objevíš. Když sedíš v autě, teleportuje se s tebou.
+- **Navigace:** v menu vyber, kam chceš, a auto ti řekne, kdy odbočit.
+
+## Pro rodiče
+
+- Hra se dá hrát i bez čtení, úkoly jsou namluvené.
+- Kdo je připojený k internetu, potká ve hře ostatní hráče a může jim psát. Zprávy nikdo nekontroluje ani nefiltruje.
+- V Nastavení se dají vypnout zvlášť *Zprávy mezi hráči* i celé *Hrát spolu s ostatními po internetu*.
+- Není tu přihlašování. Jméno je vymyšlené (třeba Ježek 42); kdo si píše vlastní, ať nepoužije celé jméno.
+- Přes veřejné MQTT servery se posílá poloha postavy ve hře, oblečení, auto, jméno ve hře a napsané zprávy.
+
+## Co je nového
+
+- **2.8 Kali** – sloni, ryby, giboni a ovocný trh na Phuketu, vrtulník u domu, dílna, zajímavější silnice, mluvená navigace, ovladatelný drift, teleport i s autem, psaní zpráv na telefonu
+- **2.7 Bastet** – teleporty se odemykají objevováním
+- **2.6 Moloc** – hudba v menu a ve hře
+- **2.5 Morrigan** – dům s bazénem na Phuketu
+- **2.4 Qetesh** – cesta do Thajska: kufry, letiště, přestup v Dauhá
+- **2.3 Tanith** – noc se světly, Kadlečák blíž
 
 ## Zdroje
 
-Mapová data © přispěvatelé OpenStreetMap (ODbL). Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Vzhled fasád kreslen podle snímků přispěvatelů Mapillary (CC BY-SA). Vytvořeno v Godot Engine.
+Mapová data © přispěvatelé OpenStreetMap (ODbL) a Overture Maps. Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Výškopis Phuketu Copernicus DEM (ESA). Vzhled fasád kreslen podle snímků přispěvatelů Mapillary (CC BY-SA). Vytvořeno v Godot Engine.
+
+Hra je soukromý projekt pro radost. Místa jsou zjednodušená a zmenšená.
