@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 63,
- "name": "3.7.5 Heru",
- "note": "Nízká kvalita na telefonech a tabletech: hladké hrany a rychlejší kreslení, okna i dlažba v dálce",
+ "version": 64,
+ "name": "3.8 Anhur",
+ "note": "Rychlejší na slabých tabletech: vzdálené postavy a zaparkované vrtulníky odpočívají, mlha v dálce, hladké hrany i na nejrychlejší kvalitě",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_63_patch.pck.0",
-    "pc_63_patch.pck.1",
-    "pc_63_patch.pck.2"
+    "pc_64_patch.pck.0",
+    "pc_64_patch.pck.1",
+    "pc_64_patch.pck.2"
    ],
-   "size": 229253120,
-   "sha256": "a585d56c613efe3a4053d8c8fe34b7183a6f33bf164b957175672f634ecde7d0"
+   "size": 232141984,
+   "sha256": "606693faa7d39fd0911467aa33d42341e1af25995d94be7d4a45ec65ff5eba1a"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_63_patch.pck.0",
-    "android_63_patch.pck.1",
-    "android_63_patch.pck.2"
+    "android_64_patch.pck.0",
+    "android_64_patch.pck.1",
+    "android_64_patch.pck.2"
    ],
-   "size": 229253120,
-   "sha256": "a585d56c613efe3a4053d8c8fe34b7183a6f33bf164b957175672f634ecde7d0"
+   "size": 232141984,
+   "sha256": "606693faa7d39fd0911467aa33d42341e1af25995d94be7d4a45ec65ff5eba1a"
   }
  }
 }
