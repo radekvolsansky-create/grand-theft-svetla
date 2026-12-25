@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 3.2 Svarog** (25. 12. 2026)
+**Aktuální verze: 3.3 Marduk** (25. 12. 2026)
 
 ## Stáhnout
 
@@ -62,6 +62,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **3.3 Marduk** – dřevo u zdi v Přísece
 - **3.2 Svarog** – pět nových úkolů po celém Phuketu: padák, surf, tuk-tuk taxi, želvičky a zvonky
 - **3.1 Nirrti** – navigace zná cestu až k domu a před nádraží
 - **3.0 Camulus** – větší cedule navigace, nápověda se při startu neukazuje (na počítači F1)
