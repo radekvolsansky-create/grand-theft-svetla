@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 62,
- "name": "3.7.4 Heru",
- "note": "Hladší hrany na telefonech a tabletech, realistický vzhled pro slabší zařízení, oprava stínů na telefonech",
+ "version": 63,
+ "name": "3.7.5 Heru",
+ "note": "Nízká kvalita na telefonech a tabletech: hladké hrany a rychlejší kreslení, okna i dlažba v dálce",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_62_patch.pck.0",
-    "pc_62_patch.pck.1",
-    "pc_62_patch.pck.2"
+    "pc_63_patch.pck.0",
+    "pc_63_patch.pck.1",
+    "pc_63_patch.pck.2"
    ],
-   "size": 219164512,
-   "sha256": "83717fcf86e03c59dee88fe142e703560c700eb3cbdcb95185253ed5e2c846bf"
+   "size": 229253120,
+   "sha256": "a585d56c613efe3a4053d8c8fe34b7183a6f33bf164b957175672f634ecde7d0"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_62_patch.pck.0",
-    "android_62_patch.pck.1",
-    "android_62_patch.pck.2"
+    "android_63_patch.pck.0",
+    "android_63_patch.pck.1",
+    "android_63_patch.pck.2"
    ],
-   "size": 219164512,
-   "sha256": "83717fcf86e03c59dee88fe142e703560c700eb3cbdcb95185253ed5e2c846bf"
+   "size": 229253120,
+   "sha256": "a585d56c613efe3a4053d8c8fe34b7183a6f33bf164b957175672f634ecde7d0"
   }
  }
 }
