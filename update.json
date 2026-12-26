@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 64,
- "name": "3.8 Anhur",
- "note": "Rychlejší na slabých tabletech: vzdálené postavy a zaparkované vrtulníky odpočívají, mlha v dálce, hladké hrany i na nejrychlejší kvalitě",
+ "version": 65,
+ "name": "3.9 Amaterasu",
+ "note": "Plavání v bazénech, prolézačka se skluzavkou a houpačkami, hraní spolu bez internetu přes hotspot, oprava Bang Rongu",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_64_patch.pck.0",
-    "pc_64_patch.pck.1",
-    "pc_64_patch.pck.2"
+    "pc_65_patch.pck.0",
+    "pc_65_patch.pck.1",
+    "pc_65_patch.pck.2"
    ],
-   "size": 232141984,
-   "sha256": "606693faa7d39fd0911467aa33d42341e1af25995d94be7d4a45ec65ff5eba1a"
+   "size": 232198336,
+   "sha256": "d0847083db1934e9999c874c8ab4acd66cea7dc4ccf95609a7d0853ffd9959aa"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_64_patch.pck.0",
-    "android_64_patch.pck.1",
-    "android_64_patch.pck.2"
+    "android_65_patch.pck.0",
+    "android_65_patch.pck.1",
+    "android_65_patch.pck.2"
    ],
-   "size": 232141984,
-   "sha256": "606693faa7d39fd0911467aa33d42341e1af25995d94be7d4a45ec65ff5eba1a"
+   "size": 232198336,
+   "sha256": "d0847083db1934e9999c874c8ab4acd66cea7dc4ccf95609a7d0853ffd9959aa"
   }
  }
 }
