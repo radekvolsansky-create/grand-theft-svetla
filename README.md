@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 4.2.3 Telesto** (26. 12. 2026)
+**Aktuální verze: 4.3 Pelops** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **4.3 Pelops** – taxikář ve Světlé, v Praze i na Phuketu: zákazník ukáže obrázkem, kam chce, a za opatrnou jízdu je spropitné
 - **4.2.3 Telesto** – navigace jde úplně vypnout, i přímo z menu pauzy
 - **4.2.2 Telesto** – opravená žádost o polohu na Androidu
 - **4.2.1 Telesto** – jízda podle GPS najde polohu i podle wifi, než se chytnou satelity
