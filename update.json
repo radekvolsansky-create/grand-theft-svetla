@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 74,
- "name": "4.3 Pelops",
- "note": "taxikář ve Světlé, v Praze i na Phuketu",
+ "version": 75,
+ "name": "4.4 Selket",
+ "note": "Superb a BMW jako skutečná auta v nejvyšším vzhledu světa, zapamatování úprav Superbu",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_74_patch.pck.0",
-    "pc_74_patch.pck.1",
-    "pc_74_patch.pck.2",
-    "pc_74_patch.pck.3"
+    "pc_75_patch.pck.0",
+    "pc_75_patch.pck.1",
+    "pc_75_patch.pck.2",
+    "pc_75_patch.pck.3"
    ],
-   "size": 342495616,
-   "sha256": "c8a9f0c472d9287241684b9808d803caf9d54fd2fceb956f3da5916772d41822"
+   "size": 355223328,
+   "sha256": "7636f10d9086e4af314dabbc0301512e7de4494a8af16fb033b2892622aa2756"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_74_patch.pck.0",
-    "android_74_patch.pck.1",
-    "android_74_patch.pck.2",
-    "android_74_patch.pck.3"
+    "android_75_patch.pck.0",
+    "android_75_patch.pck.1",
+    "android_75_patch.pck.2",
+    "android_75_patch.pck.3"
    ],
-   "size": 342495616,
-   "sha256": "c0205d094b5daf38dd4b76eb26088baea234bb3c05d4604afe1393f28a077d68"
+   "size": 355223328,
+   "sha256": "95bcec5f16662ac1528089626bf18865f868fddb6786210d6150b7f21bd8ea7a"
   }
  }
 }
