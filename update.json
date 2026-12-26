@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 77,
- "name": "4.6 Satet",
- "note": "Nový Mustang, opravené čelní sklo Superbu",
+ "version": 78,
+ "name": "4.6.1 Satet",
+ "note": "Oprava nových kreslených aut: střecha Mustangu, díry mezi panely, světla při lakování",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_77_patch.pck.0",
-    "pc_77_patch.pck.1",
-    "pc_77_patch.pck.2",
-    "pc_77_patch.pck.3"
+    "pc_78_patch.pck.0",
+    "pc_78_patch.pck.1",
+    "pc_78_patch.pck.2",
+    "pc_78_patch.pck.3"
    ],
-   "size": 363622944,
-   "sha256": "3367db4653b6fc5c32dfcb0f3aa95b2ca060e34a151ff092b87d2e328299ed84"
+   "size": 363982592,
+   "sha256": "0e0b998043b5743b9690ce9dcfe7acf4d137251ef4b914cc3ce429555e45352b"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_77_patch.pck.0",
-    "android_77_patch.pck.1",
-    "android_77_patch.pck.2",
-    "android_77_patch.pck.3"
+    "android_78_patch.pck.0",
+    "android_78_patch.pck.1",
+    "android_78_patch.pck.2",
+    "android_78_patch.pck.3"
    ],
-   "size": 363622944,
-   "sha256": "e532e97dc5dda3dc229dbb5871a4820b8299b8ff37747cb40fd8624694d08864"
+   "size": 363982592,
+   "sha256": "0eb3230b55e07972110363e4d32c5c273a798a32b175c98f5ed9da44a9e86160"
   }
  }
 }
