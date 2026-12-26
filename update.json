@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 65,
- "name": "3.9 Amaterasu",
- "note": "Plavání v bazénech, prolézačka se skluzavkou a houpačkami, hraní spolu bez internetu přes hotspot, oprava Bang Rongu",
+ "version": 66,
+ "name": "3.9.1 Amaterasu",
+ "note": "Thajský dům má vnitřek i venkovní sprchu, u bazénu v Přísece se griluje, opravené houpačky",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_65_patch.pck.0",
-    "pc_65_patch.pck.1",
-    "pc_65_patch.pck.2"
+    "pc_66_patch.pck.0",
+    "pc_66_patch.pck.1",
+    "pc_66_patch.pck.2"
    ],
-   "size": 232198336,
-   "sha256": "d0847083db1934e9999c874c8ab4acd66cea7dc4ccf95609a7d0853ffd9959aa"
+   "size": 232257984,
+   "sha256": "d2bb22ca8945b897a2461d25dfa32496210329964554c4effd8651943de71ceb"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_65_patch.pck.0",
-    "android_65_patch.pck.1",
-    "android_65_patch.pck.2"
+    "android_66_patch.pck.0",
+    "android_66_patch.pck.1",
+    "android_66_patch.pck.2"
    ],
-   "size": 232198336,
-   "sha256": "d0847083db1934e9999c874c8ab4acd66cea7dc4ccf95609a7d0853ffd9959aa"
+   "size": 232257984,
+   "sha256": "d2bb22ca8945b897a2461d25dfa32496210329964554c4effd8651943de71ceb"
   }
  }
 }
