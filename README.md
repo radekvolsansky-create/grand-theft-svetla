@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 4.9 Heket** (26. 12. 2026)
+**Aktuální verze: 4.9.1 Heket** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **4.9.1 Heket** – tuning i pro Tatru, míchačku a kamion na velké točně před dílnou, u velkých aut je kamera výš
 - **4.9 Heket** – na závodní okruh se všemi auty včetně Tatry a míchačky; u každého času je auto, kterým byl zajetý
 - **4.8.2 Heket** – Tatra a míchačka můžou tankovat, pumpa si všimne auta kdekoliv pod střechou
 - **4.8.1 Heket** – Tatra se rozjíždí pomaleji
