@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 66,
- "name": "3.9.1 Amaterasu",
- "note": "Thajský dům má vnitřek i venkovní sprchu, u bazénu v Přísece se griluje, opravené houpačky",
+ "version": 67,
+ "name": "4.0 Isis",
+ "note": "Malá dětská Praha: známá místa blízko u sebe a pár širokých ulic; velkou Prahu zapneš v Nastavení",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_66_patch.pck.0",
-    "pc_66_patch.pck.1",
-    "pc_66_patch.pck.2"
+    "pc_67_patch.pck.0",
+    "pc_67_patch.pck.1",
+    "pc_67_patch.pck.2"
    ],
-   "size": 232257984,
-   "sha256": "d2bb22ca8945b897a2461d25dfa32496210329964554c4effd8651943de71ceb"
+   "size": 267193120,
+   "sha256": "bdd828ab801dcf8f1fe30003e2403d266f960cf923d0ff36d299cf8d9c08cf43"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_66_patch.pck.0",
-    "android_66_patch.pck.1",
-    "android_66_patch.pck.2"
+    "android_67_patch.pck.0",
+    "android_67_patch.pck.1",
+    "android_67_patch.pck.2"
    ],
-   "size": 232257984,
-   "sha256": "d2bb22ca8945b897a2461d25dfa32496210329964554c4effd8651943de71ceb"
+   "size": 267193120,
+   "sha256": "bdd828ab801dcf8f1fe30003e2403d266f960cf923d0ff36d299cf8d9c08cf43"
   }
  }
 }
