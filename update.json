@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 70,
- "name": "4.2 Telesto",
- "note": "jízda podle GPS (děti v autě), oprava čtverečků na zemi v nejvyšší grafice",
+ "version": 71,
+ "name": "4.2.1 Telesto",
+ "note": "GPS: poloha i podle wifi, než se chytnou satelity",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_70_patch.pck.0",
-    "pc_70_patch.pck.1",
-    "pc_70_patch.pck.2",
-    "pc_70_patch.pck.3"
+    "pc_71_patch.pck.0",
+    "pc_71_patch.pck.1",
+    "pc_71_patch.pck.2",
+    "pc_71_patch.pck.3"
    ],
-   "size": 339499520,
-   "sha256": "eb43d82624aed509473e08c1b52d52006b5eb9ab4e56228a327eebe0f20e6321"
+   "size": 339501472,
+   "sha256": "c28a9660a98c4b18d6d1abe2547cd2ed34eb18d0d78755f7b4d55ab4f5ef35ef"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_70_patch.pck.0",
-    "android_70_patch.pck.1",
-    "android_70_patch.pck.2",
-    "android_70_patch.pck.3"
+    "android_71_patch.pck.0",
+    "android_71_patch.pck.1",
+    "android_71_patch.pck.2",
+    "android_71_patch.pck.3"
    ],
-   "size": 339499520,
-   "sha256": "91cec5f46663ef6edefb94586610b38c9b8be32e1db76c20bd0e5cb8f869d140"
+   "size": 339501472,
+   "sha256": "4cc3f98c2ec4741c3e1fc9775349df6ea58151d99e54062b127bdf0ecbf55f19"
   }
  }
 }
