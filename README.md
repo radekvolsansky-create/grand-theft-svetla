@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 4.0.1 Isis** (26. 12. 2026)
+**Aktuální verze: 4.1 Khonsu** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **4.1 Khonsu** – zkouška nejvyšší grafiky pro silné stroje: Příseka se skutečnými materiály, stromy, trávou, světlem a oblohou. Zapne se v Nastavení, *Vzhled světa: nejvyšší*
 - **4.0.1 Isis** – kamarádi se při hraní přes hotspot pohybují plynule, opravený dům na Staroměstském náměstí v dětské Praze
 - **4.0 Isis** – nová malá Praha pro děti: nádraží, Václavák, Staromák, Karlův most a Hrad jsou blízko u sebe a spojuje je pár širokých ulic. Původní velká Praha se zapne v Nastavení, *Mapa Prahy: normální*
 - **3.9.1 Amaterasu** – do domu na Phuketu se dá vejít: kuchyň, obývák s dřevěným stropem, ložnice, herna s kuličkami a venkovní sprcha. V Přísece se dají opékat buřty na grilu. Opravené houpačky, které se na rychlých displejích zasekávaly
@@ -91,6 +92,6 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Zdroje
 
-Mapová data © přispěvatelé OpenStreetMap (ODbL) a Overture Maps. Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Výškopis Phuketu Copernicus DEM (ESA). Vzhled fasád kreslen podle snímků přispěvatelů Mapillary (CC BY-SA). Vytvořeno v Godot Engine.
+Mapová data © přispěvatelé OpenStreetMap (ODbL) a Overture Maps. Výškopis, model povrchu, ortofoto a RÚIAN © ČÚZK (CC BY 4.0). Výškopis Phuketu Copernicus DEM (ESA). Vzhled fasád kreslen podle snímků přispěvatelů Mapillary (CC BY-SA). Povrchy, rostliny, doplňky a obloha nejvyššího vzhledu Poly Haven a ambientCG (CC0). Vytvořeno v Godot Engine.
 
 Hra je soukromý projekt pro radost. Místa jsou zjednodušená a zmenšená.
