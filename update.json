@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 81,
- "name": "4.8.1 Heket",
- "note": "Tatra se rozjíždí pomaleji",
+ "version": 82,
+ "name": "4.8.2 Heket",
+ "note": "Tatra a míchačka můžou tankovat. Pumpa si všimne auta kdekoliv pod střechou.",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_81_patch.pck.0",
-    "pc_81_patch.pck.1",
-    "pc_81_patch.pck.2",
-    "pc_81_patch.pck.3"
+    "pc_82_patch.pck.0",
+    "pc_82_patch.pck.1",
+    "pc_82_patch.pck.2",
+    "pc_82_patch.pck.3"
    ],
-   "size": 372592672,
-   "sha256": "16968cbaf910084a78b0153c2ae0513deedbed71fd8f3db638ae3b3cd2b6a798"
+   "size": 372593216,
+   "sha256": "7a6458acc67eb7aa29c8e7ee19103ba3b378d2620004b0a26b06941633b6aba3"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_81_patch.pck.0",
-    "android_81_patch.pck.1",
-    "android_81_patch.pck.2",
-    "android_81_patch.pck.3"
+    "android_82_patch.pck.0",
+    "android_82_patch.pck.1",
+    "android_82_patch.pck.2",
+    "android_82_patch.pck.3"
    ],
-   "size": 372592672,
-   "sha256": "b4e33e46e565223a462bfa0e9b8c373e1e1f0721fe0adb2ffec5cc052f6d8b7c"
+   "size": 372593216,
+   "sha256": "9ff44d6da26e0c24d9c65c8c66f6b5c72e1d1fdaa830075d9844fddd869c84b9"
   }
  }
 }
