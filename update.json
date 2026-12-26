@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 79,
- "name": "4.7 Heket",
- "note": "Vojenská Tatra 815 u souseda na zahradě",
+ "version": 80,
+ "name": "4.8 Heket",
+ "note": "Soused má v Přísece i BMW 635 CSi",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_79_patch.pck.0",
-    "pc_79_patch.pck.1",
-    "pc_79_patch.pck.2",
-    "pc_79_patch.pck.3"
+    "pc_80_patch.pck.0",
+    "pc_80_patch.pck.1",
+    "pc_80_patch.pck.2",
+    "pc_80_patch.pck.3"
    ],
-   "size": 364292320,
-   "sha256": "11e33200e14071f0a39bee44daf6bf3cde9d2c80e2fba101ee584287f3bdd64d"
+   "size": 372592640,
+   "sha256": "59a5f1921301023f0157fd2ac97f0e186e472033331d394021f62cbadb7a3554"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_79_patch.pck.0",
-    "android_79_patch.pck.1",
-    "android_79_patch.pck.2",
-    "android_79_patch.pck.3"
+    "android_80_patch.pck.0",
+    "android_80_patch.pck.1",
+    "android_80_patch.pck.2",
+    "android_80_patch.pck.3"
    ],
-   "size": 364292320,
-   "sha256": "5207e40adb07c186816eaa9b09b40a09d4d0a89d639b20258b4094578e6fb838"
+   "size": 372592640,
+   "sha256": "8ecfccd1f4707e0a1add941675d2b512839d47bfd38d736d38959d1418f77198"
   }
  }
 }
