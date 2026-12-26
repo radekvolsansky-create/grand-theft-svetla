@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 76,
- "name": "4.5 Selket",
- "note": "Nový Superb a BMW i v kreslené verzi",
+ "version": 77,
+ "name": "4.6 Satet",
+ "note": "Nový Mustang, opravené čelní sklo Superbu",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_76_patch.pck.0",
-    "pc_76_patch.pck.1",
-    "pc_76_patch.pck.2",
-    "pc_76_patch.pck.3"
+    "pc_77_patch.pck.0",
+    "pc_77_patch.pck.1",
+    "pc_77_patch.pck.2",
+    "pc_77_patch.pck.3"
    ],
-   "size": 357252032,
-   "sha256": "7f4f7314aba5fa67892aa96407a18c505bb1b37664a996fd5c46b16dc47dd004"
+   "size": 363622944,
+   "sha256": "3367db4653b6fc5c32dfcb0f3aa95b2ca060e34a151ff092b87d2e328299ed84"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_76_patch.pck.0",
-    "android_76_patch.pck.1",
-    "android_76_patch.pck.2",
-    "android_76_patch.pck.3"
+    "android_77_patch.pck.0",
+    "android_77_patch.pck.1",
+    "android_77_patch.pck.2",
+    "android_77_patch.pck.3"
    ],
-   "size": 357252032,
-   "sha256": "68992c9116dc479d00e2165b8af3577d9b989aaa8eb4ab0836550720d661f5fe"
+   "size": 363622944,
+   "sha256": "e532e97dc5dda3dc229dbb5871a4820b8299b8ff37747cb40fd8624694d08864"
   }
  }
 }
