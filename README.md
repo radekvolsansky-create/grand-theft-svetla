@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 3.8 Anhur** (25. 12. 2026)
+**Aktuální verze: 3.9 Amaterasu** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -56,12 +56,14 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 - Hra se dá hrát i bez čtení, úkoly jsou namluvené.
 - Kdo je připojený k internetu, potká ve hře ostatní hráče a může jim psát. Zprávy nikdo nekontroluje ani nefiltruje.
-- V Nastavení se dají vypnout zvlášť *Zprávy mezi hráči* i celé *Hrát spolu s ostatními po internetu*.
+- V Nastavení se dají vypnout zvlášť *Zprávy mezi hráči* i celé *Hrát spolu s ostatními*.
+- **Bez internetu (letadlo, chata):** na mobilu zapni hotspot a v Nastavení hry *Bez internetu: tohle zařízení je server*. Ostatní se připojí k jeho Wi-Fi a hra si ho najde sama. Hra na mobilu musí zůstat otevřená.
 - Není tu přihlašování. Jméno je vymyšlené (třeba Ježek 42); kdo si píše vlastní, ať nepoužije celé jméno.
 - Přes veřejné MQTT servery se posílá poloha postavy ve hře, oblečení, auto, jméno ve hře a napsané zprávy.
 
 ## Co je nového
 
+- **3.9 Amaterasu** – v bazénech v Přísece i na Phuketu se dá plavat a odpočívat na lehátku, zastřešení bazénu se odsouvá, prolézačka má schody, skluzavku a houpačky. Hrát spolu jde i bez internetu přes hotspot. Oprava silnice a brány v Bang Rongu
 - **3.8 Anhur** – hra běží rychleji na slabších tabletech: vzdálené postavy a zaparkované vrtulníky nezatěžují procesor, v dálce je na nižších kvalitách mlha. Hladké hrany má i nejrychlejší kvalita
 - **3.7.5 Heru** – nízká kvalita na telefonech a tabletech má hladké hrany a kreslí se rychleji, okna a dlažba v Praze jsou vidět i z dálky
 - **3.7.4 Heru** – hladší hrany na telefonech a tabletech, realistický vzhled je pro slabší zařízení mnohem lehčí a na telefonech má opravené stíny
