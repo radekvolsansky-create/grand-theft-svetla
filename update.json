@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 73,
- "name": "4.2.3 Telesto",
- "note": "navigace jde úplně vypnout",
+ "version": 74,
+ "name": "4.3 Pelops",
+ "note": "taxikář ve Světlé, v Praze i na Phuketu",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_73_patch.pck.0",
-    "pc_73_patch.pck.1",
-    "pc_73_patch.pck.2",
-    "pc_73_patch.pck.3"
+    "pc_74_patch.pck.0",
+    "pc_74_patch.pck.1",
+    "pc_74_patch.pck.2",
+    "pc_74_patch.pck.3"
    ],
-   "size": 339503936,
-   "sha256": "11baf69d32ed26322c6c168bde170415482a808f8477d25029e51897efa6e22a"
+   "size": 342495616,
+   "sha256": "c8a9f0c472d9287241684b9808d803caf9d54fd2fceb956f3da5916772d41822"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_73_patch.pck.0",
-    "android_73_patch.pck.1",
-    "android_73_patch.pck.2",
-    "android_73_patch.pck.3"
+    "android_74_patch.pck.0",
+    "android_74_patch.pck.1",
+    "android_74_patch.pck.2",
+    "android_74_patch.pck.3"
    ],
-   "size": 339503936,
-   "sha256": "154822229be916c031586ad0570f81ab90011fa0d16c8c100fadcdc69612f18e"
+   "size": 342495616,
+   "sha256": "c0205d094b5daf38dd4b76eb26088baea234bb3c05d4604afe1393f28a077d68"
   }
  }
 }
