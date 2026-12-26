@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 72,
- "name": "4.2.2 Telesto",
- "note": "GPS: opravená žádost o polohu na Androidu",
+ "version": 73,
+ "name": "4.2.3 Telesto",
+ "note": "navigace jde úplně vypnout",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_72_patch.pck.0",
-    "pc_72_patch.pck.1",
-    "pc_72_patch.pck.2",
-    "pc_72_patch.pck.3"
+    "pc_73_patch.pck.0",
+    "pc_73_patch.pck.1",
+    "pc_73_patch.pck.2",
+    "pc_73_patch.pck.3"
    ],
-   "size": 339502592,
-   "sha256": "b18821845c107aa70446b2a1c74bb51cb653665a6e1ddb3dbcc78b5106e914c0"
+   "size": 339503936,
+   "sha256": "11baf69d32ed26322c6c168bde170415482a808f8477d25029e51897efa6e22a"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_72_patch.pck.0",
-    "android_72_patch.pck.1",
-    "android_72_patch.pck.2",
-    "android_72_patch.pck.3"
+    "android_73_patch.pck.0",
+    "android_73_patch.pck.1",
+    "android_73_patch.pck.2",
+    "android_73_patch.pck.3"
    ],
-   "size": 339502592,
-   "sha256": "6a2bc78d7cc99f69a7b6edc44081d19cbaff831b2470c9af2df2bb7f1a6bf319"
+   "size": 339503936,
+   "sha256": "154822229be916c031586ad0570f81ab90011fa0d16c8c100fadcdc69612f18e"
   }
  }
 }
