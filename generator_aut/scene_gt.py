@@ -9,7 +9,7 @@ src = src.replace('g.data.materials.append(m)', 't = m.node_tree.nodes.new("Shad
 src = src.replace('V = {', 'V = {"gf": ((-2.45, .95, 1.60), (-.15, .10, .72), 30), "gr": ((6.1, -.75, 1.65), (3.2, .02, .80), 34), "lamp": ((-2.6, 1.6, .85), (-.55, .55, .58), 85), ')
 src = src.replace('b.inputs["Roughness"].default_value = q[2]\n', 'b.inputs["Roughness"].default_value = q[2]\n            if n == "paint": b.inputs["Specular IOR Level"].default_value = .05\n')
 src = src.replace('V = {', 'V = {"tl": ((5.3, 1.35, .95), (3.62, .52, .72), 60), "bm": ((6.3, -.6, .8), (3.7, .0, .55), 60), "in": ((-.6, 0, 1.25), (1.6, 0, 1.0), 40), ')
-i = src.index('    text("Probas", .046, "decal", lambda v: door(1)'); j = src.index('def mesh(name')
+i = src.index('    text("1GT 2026"' if '1GT 2026' in src else '    text("1GT 0330"'); j = src.index('def mesh(name')
 src = src[:i] + '''    x1, z1, tl = PLATES[0][0]
     text("1GT 0500", .095, "plate_t", lambda v: np.c_[x1 + v[:, 1] * tl, v[:, 0] * .78, z1 + v[:, 1]], B)
 ''' + src[j:]
