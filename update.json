@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 67,
- "name": "4.0 Isis",
- "note": "Malá dětská Praha: známá místa blízko u sebe a pár širokých ulic; velkou Prahu zapneš v Nastavení",
+ "version": 68,
+ "name": "4.0.1 Isis",
+ "note": "Plynulejší hraní spolu přes hotspot, opravené domy na Staroměstském náměstí",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_67_patch.pck.0",
-    "pc_67_patch.pck.1",
-    "pc_67_patch.pck.2"
+    "pc_68_patch.pck.0",
+    "pc_68_patch.pck.1",
+    "pc_68_patch.pck.2"
    ],
-   "size": 267193120,
-   "sha256": "bdd828ab801dcf8f1fe30003e2403d266f960cf923d0ff36d299cf8d9c08cf43"
+   "size": 267378368,
+   "sha256": "64f260a62a5cba6caad29776eb766f2fbe03d7e8f3fb15bb1fb2124c697cc492"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_67_patch.pck.0",
-    "android_67_patch.pck.1",
-    "android_67_patch.pck.2"
+    "android_68_patch.pck.0",
+    "android_68_patch.pck.1",
+    "android_68_patch.pck.2"
    ],
-   "size": 267193120,
-   "sha256": "bdd828ab801dcf8f1fe30003e2403d266f960cf923d0ff36d299cf8d9c08cf43"
+   "size": 267378368,
+   "sha256": "64f260a62a5cba6caad29776eb766f2fbe03d7e8f3fb15bb1fb2124c697cc492"
   }
  }
 }
