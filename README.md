@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 4.0 Isis** (26. 12. 2026)
+**Aktuální verze: 4.0.1 Isis** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **4.0.1 Isis** – kamarádi se při hraní přes hotspot pohybují plynule, opravený dům na Staroměstském náměstí v dětské Praze
 - **4.0 Isis** – nová malá Praha pro děti: nádraží, Václavák, Staromák, Karlův most a Hrad jsou blízko u sebe a spojuje je pár širokých ulic. Původní velká Praha se zapne v Nastavení, *Mapa Prahy: normální*
 - **3.9.1 Amaterasu** – do domu na Phuketu se dá vejít: kuchyň, obývák s dřevěným stropem, ložnice, herna s kuličkami a venkovní sprcha. V Přísece se dají opékat buřty na grilu. Opravené houpačky, které se na rychlých displejích zasekávaly
 - **3.9 Amaterasu** – v bazénech v Přísece i na Phuketu se dá plavat a odpočívat na lehátku, zastřešení bazénu se odsouvá, prolézačka má schody, skluzavku a houpačky. Hrát spolu jde i bez internetu přes hotspot. Oprava silnice a brány v Bang Rongu
