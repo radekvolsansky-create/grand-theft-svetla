@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 4.5 Selket** (26. 12. 2026)
+**Aktuální verze: 4.6 Satet** (26. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **4.6 Satet** – nový Mustang v kreslené i realistické verzi, opravené čelní sklo Superbu
 - **4.5 Selket** – nový Superb a BMW i v kreslené verzi
 - **4.4 Selket** – Superb a BMW jako skutečná auta, když je v Nastavení vzhled světa „nejvyšší“
 - **4.3 Pelops** – taxikář ve Světlé, v Praze i na Phuketu: zákazník ukáže obrázkem, kam chce, a za opatrnou jízdu je spropitné
