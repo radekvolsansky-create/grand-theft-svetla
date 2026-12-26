@@ -114,13 +114,13 @@ sill = PP(np.array([(.30, LOW), (2.56, LOW), (2.56, .262), (.30, .262)])).differ
 # ---- roof frame, windscreen, roof glass, rear screen, tailgate, rear wing
 ws = smooth(np.array([(.640, 0), (.652, .25), (.700, .50), (.768, .672), (.795, .735), (.95, .712), (1.15, .680), (1.36, .640), (1.412, .615), (1.392, .35), (1.380, 0)]), .012, False, (4, 8)); fr3 = side(FR); up_ = (FR[:, 0] > .86) & (FR[:, 0] < 1.40) & (FR[:, 1] > np.interp(FR[:, 0], [.8, 1.4], [1.02, 1.25])); q_ = fr3[up_]; q_ = q_[np.argsort(q_[:, 0])]
 aP = np.c_[q_[:, 0] - .012, np.abs(q_[:, 1]) - np.interp(q_[:, 0], [.86, 1.0, 1.40], [.040, .046, .050])][::4]                 # the pillar is the same width all the way
-ws = np.r_[smooth(np.array([(.640, 0), (.652, .25), (.700, .50), (.768, .672), (aP[0][0] - .035, aP[0][1] + .012)])), smooth(aP), smooth(np.array([(1.408, aP[-1][1] - .03), (1.392, .35), (1.380, 0)]))]; Gws = Polygon(np.r_[ws, [(1.38, 0), (.64, 0)]]).buffer(0)
+print("pillar", np.round(aP[::3], 3).tolist()); Gws = Polygon(np.r_[ws, [(1.38, 0), (.64, 0)]]).buffer(0)
 rs = smooth(np.array([(2.765, 0), (2.775, .30), (2.800, .535), (2.840, .575), (3.05, .607), (3.28, .632), (3.42, .636), (3.475, .595), (3.505, .35), (3.512, 0)]), .012, False); Grs = Polygon(np.r_[rs, [(3.512, 0), (2.765, 0)]])
 pano = Polygon([(1.400, 0), (1.412, .35), (1.435, .585), (1.50, .588), (2.42, .545), (2.44, .50), (2.44, 0)])
 hatch = smooth(np.array([(2.735, 0), (2.745, .30), (2.770, .55), (2.830, .616), (3.05, .650), (3.30, .682), (3.50, .708), (3.66, .727), (3.80, .73)]), .012)                     # its side line from above
 R_T = 9
 for n, g, m in (("windscreen", Gws, "glass"), ("rearglass", Grs, "glassd")):
-    panel(n, "T", g.buffer(-.030), m, gap=0, fold=0, off=-.002, area=9e-4); panel(n + "_frit", "T", g.difference(g.buffer(-.0305)), "gloss", gap=.0015, fold=.006, off=-.002)
+    gi = g.buffer(.0005).union(affinity.scale(g, 1, -1, origin=(0, 0)).buffer(.0005)).buffer(-.0305).intersection(box(-1, 0, 9, 9)); panel(n, "T", gi, m, gap=0, fold=0, off=-.002, area=9e-4); panel(n + "_frit", "T", g.difference(gi), "gloss", gap=.0015, fold=.006, off=-.002)
 panel("pano", "T", pano, "gloss", gap=.002, fold=.008, off=-.001, area=6e-4)
 hT = np.r_[hatch]; hx = Polygon(np.r_[hatch, [(3.80, 0), (2.735, 0)]])
 ro = Polygon([(1.36, 0), (1.39, .38), (1.415, .60), (1.6, .60), (2.7, .60), (2.80, .60), (2.735, .2), (2.735, 0)])

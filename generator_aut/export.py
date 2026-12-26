@@ -1,7 +1,7 @@
 """python3 export.py e46|superb -> vehicles/moje/<name>_real.glb: nodes body, (soft), wheel_l, wheel_r; +Z forward, +X left; a surface for every material"""
 import os, sys, json, struct, numpy as np, pickle
-K = sys.argv[1]; E = K == "e46"; sys.argv = ["scene"]; src = open("/home/claude/blend/scene_e46.py" if E else "/home/claude/blend/scene.py").read(); exec(compile(src, "s", "exec")); WB = 2.725 if E else 2.841
-if E: B0 = BODY[:len(BODY) - len(SOFT)]; S0 = flip(SOFT)
+K = sys.argv[1]; E = K in ("e46", "gt"); sys.argv = ["scene"]; src = open(f"/home/claude/blend/scene_{K}.py" if E else "/home/claude/blend/scene.py").read(); exec(compile(src, "s", "exec")); WB = {"e46": 2.725, "gt": 2.720}.get(K, 2.841)
+if E: B0 = BODY[:len(BODY) - len(SOFT)]; S0 = flip(SOFT) if SOFT else []
 else: B0 = BODY; S0 = []
 bpy.ops.wm.read_factory_settings(use_empty=True); D = {n: bpy.data.materials.new(n) for n in ("plate_t", "decal")}; words(D, bpy.context.scene); T = []
 for o in bpy.data.objects:

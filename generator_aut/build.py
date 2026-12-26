@@ -6,7 +6,7 @@ from shapely.ops import unary_union
 from shapely import affinity
 import os, importlib
 SHN = os.environ.get('CAR', 'shape'); SH = importlib.import_module(SHN); globals().update({k: v for k, v in vars(SH).items() if not k.startswith('__')})
-PARTS = []; ZC = getattr(SH, 'ZC', .75)
+TOON = bool(os.environ.get('TOON')); PARTS = []; ZC = getattr(SH, 'ZC', .75)
 def add(name, v, n, f, mat, mirror=True):
     v = np.asarray(v, float); n = np.asarray(n, float); f = np.asarray(f, int)
     nf = np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]]); bad = (nf * n[f].sum(1)).sum(1) < 0; f[bad] = f[bad][:, ::-1]
@@ -71,17 +71,21 @@ def panel(name, k, pg, mat, gap=.0021, fold=.016, off=0., area=2.2e-4, lines=(),
         if k == "R" and x1 > LS - .004: ax = affinity.scale(pg, -1, 1, origin=(LS, 0))
         if ax is not None:
             pg = pg.buffer(.0008, join_style=2).union(ax.buffer(.0008, join_style=2)).buffer(-.0008, join_style=2); mirror = False; lines = [np.r_[np.asarray(l)[:0:-1] * [-1, 1], np.asarray(l)] if k == "R" and x0 < .004 else np.r_[np.asarray(l), np.asarray(l)[::-1] * [-1, 1] + [2 * LS, 0]] if k == "R" else l for l in lines]; lines = [*lines, *[np.asarray(l) * [1, -1] if k == "T" else np.asarray(l) * [-1, 1] + [0 if x0 < .004 else 2 * LS, 0] for l in lines if k == "T"]]
+    if TOON:
+        if mat == "paint" or mat == "glass": gap = max(gap, .0055) if gap else 0
+        fold = .07 if name == "lens_f" or name.startswith("lens") else 0; lines = [l for i, l in enumerate(lines) if len(lines) < 4 and i % 3 == 1]; area = area * 9 if area < 2e-3 else area * 3
+        if off < -.009 and name.startswith("under"): off = -.012
     for g in getattr(pg.buffer(0), "geoms", [pg.buffer(0)]):
         g0 = g; g = g.buffer(-gap, join_style=1) if gap else g
         if seam is not None: g = unary_union([g, g0.intersection(seam.buffer(gap * 2.5))]).buffer(.0002).buffer(-.0002)
         for q in getattr(g, "geoms", [g]):
             if q.is_empty or q.area < 2e-5: continue
-            q = q.simplify(.0004 * Q); v, f = tri(q, area * Q, lines, .012 * Q ** .5); p = lift(k, v); n = grad(p)
+            q = q.simplify(.0022 if TOON else .0004 * Q); v, f = tri(q, area * Q, lines, .075 if TOON else .012 * Q ** .5); p = lift(k, v); n = grad(p, .07) if TOON and mat == 'paint' else grad(p)
             if off: p = p + n * off
             add(name, p, n, f, mat, mirror)
             if fold:
                 for r in [q.exterior, *q.interiors]:
-                    c = dens(arr(r), .012 * Q ** .5, True); a = lift(k, c); N = grad(a); a = a + N * off; t = np.roll(a, -1, 0) - np.roll(a, 1, 0); t /= np.linalg.norm(t, axis=1)[:, None]; B = np.cross(t, N)
+                    c = dens(arr(r), .05 if TOON else .012 * Q ** .5, True); a = lift(k, c); N = grad(a); a = a + N * off; t = np.roll(a, -1, 0) - np.roll(a, 1, 0); t /= np.linalg.norm(t, axis=1)[:, None]; B = np.cross(t, N)
                     e = lift(k, c + (lambda w: np.c_[w[:, 1], -w[:, 0]])((np.roll(c, -1, 0) - np.roll(c, 1, 0)) / np.linalg.norm(np.roll(c, -1, 0) - np.roll(c, 1, 0), axis=1)[:, None]) * (.003 if (r is q.exterior) == r.is_ccw else -.003))
                     B *= np.where((B * (e - a)).sum(1) < 0, -1, 1)[:, None]
                     R = [(a, N), (a + B * edge * .7 - N * edge * .3, (N + B) * .7071), (a + B * edge - N * edge, B), (a + B * edge - N * (fold + edge), B)]
@@ -89,15 +93,22 @@ def panel(name, k, pg, mat, gap=.0021, fold=.016, off=0., area=2.2e-4, lines=(),
                     fs = np.concatenate([np.r_[np.c_[i + m * w, j + m * w, j + m * w + m], np.c_[i + m * w, j + m * w + m, i + m * w + m]] for w in range(len(R) - 1)]); fs = fs[(keep[fs % m]).any(1)]; add(name + "_e", V, NN, fs, fmat or mat, mirror)
 def strip(name, c3, w, mat, h=.004, closed=False, mirror=True, up=None):
     """a raised moulding along a curve lying on the skin"""
-    a = np.asarray(c3); N = grad(a); t = (np.roll(a, -1, 0) - np.roll(a, 1, 0)); 
+    a = np.asarray(c3); st_ = 1
+    if TOON and len(a) > 9: st_ = max(1, round(.05 / max(1e-4, np.median(np.linalg.norm(np.diff(a, axis=0), axis=1))))); st_ = min(st_, len(a) // 8); k_ = np.arange(0, len(a), st_); k_ = k_ if closed or k_[-1] == len(a) - 1 else np.r_[k_, len(a) - 1]; w = np.asarray(w)[k_] if np.ndim(w) else w; a = a[k_]
+    N = grad(a); t = (np.roll(a, -1, 0) - np.roll(a, 1, 0)); 
     if not closed: t[0] = a[1] - a[0]; t[-1] = a[-1] - a[-2]
-    w = np.broadcast_to(np.asarray(w, float), (len(a),))[:, None]; t /= np.linalg.norm(t, axis=1)[:, None]; B = np.cross(t, N); an = np.linspace(0, math.pi, 9); V, NN = [], []
+    w = np.broadcast_to(np.asarray(w, float), (len(a),))[:, None]; t /= np.linalg.norm(t, axis=1)[:, None]; B = np.cross(t, N); an = np.linspace(0, math.pi, 9 if not TOON else 4); V, NN = [], []
     for q in an: V.append(a + B * math.cos(q) * w / 2 + N * (math.sin(q) ** .6 * h - .0005)); u = B * math.cos(q) * h + N * math.sin(q) * w / 2; NN.append(u / np.linalg.norm(u, axis=1)[:, None])
     m = len(a); i = np.arange(m if closed else m - 1); j = (i + 1) % m
-    f = np.concatenate([np.r_[np.c_[i + m * k, j + m * k, j + m * k + m], np.c_[i + m * k, j + m * k + m, i + m * k + m]] for k in range(8)]); add(name, np.concatenate(V), np.concatenate(NN), f, mat, mirror)
+    f = np.concatenate([np.r_[np.c_[i + m * k, j + m * k, j + m * k + m], np.c_[i + m * k, j + m * k + m, i + m * k + m]] for k in range(len(an) - 1)]); add(name, np.concatenate(V), np.concatenate(NN), f, mat, mirror)
 def surf(name, G, mat, mirror=True, flip=False, wrap=(False, False)):
     """grid of points -> smooth sheet"""
-    G = np.asarray(G, float); a, b = G.shape[:2]
+    G = np.asarray(G, float)
+    if TOON:
+        for ax in (0, 1):
+            m_ = G.shape[ax]; lim = 14 if wrap[ax] else 7
+            if m_ > lim + 2: k_ = np.unique(np.round(np.linspace(0, m_ if wrap[ax] else m_ - 1, lim, endpoint=not wrap[ax])).astype(int)); G = np.take(G, k_, axis=ax)
+    a, b = G.shape[:2]
     du = np.gradient(G, axis=0) if not wrap[0] else np.roll(G, -1, 0) - np.roll(G, 1, 0); dv = np.gradient(G, axis=1) if not wrap[1] else np.roll(G, -1, 1) - np.roll(G, 1, 1)
     n = np.cross(du, dv); n /= np.maximum(np.linalg.norm(n, axis=2), 1e-9)[..., None]; n = -n if flip else n; i, j = np.meshgrid(np.arange(a if wrap[0] else a - 1), np.arange(b if wrap[1] else b - 1), indexing="ij"); i, j = i.ravel(), j.ravel(); I = lambda x, y: (x % a) * b + y % b
     add(name, G.reshape(-1, 3), n.reshape(-1, 3), np.r_[np.c_[I(i, j), I(i + 1, j), I(i + 1, j + 1)], np.c_[I(i, j), I(i + 1, j + 1), I(i, j + 1)]], mat, mirror)
@@ -106,7 +117,7 @@ def rbox(name, c, s, mat, r=.01, rot=None, mirror=True, n=3 if float(os.environ.
     s = np.asarray(s, float) / 2; r = min(r, *(s * .98)); 
     for ax in range(3):
         for sg in (-1, 1):
-            u = np.linspace(-1, 1, 2 * n + 2); A, B = np.meshgrid(np.sign(u) * np.abs(u) ** .5, np.sign(u) * np.abs(u) ** .5, indexing="ij"); P = np.zeros((*A.shape, 3)); P[..., ax] = sg * s[ax]; P[..., (ax + 1) % 3] = A * s[(ax + 1) % 3]; P[..., (ax + 2) % 3] = B * s[(ax + 2) % 3]
+            n = 0 if TOON else n; u = np.linspace(-1, 1, 2 * n + 2); A, B = np.meshgrid(np.sign(u) * np.abs(u) ** .5, np.sign(u) * np.abs(u) ** .5, indexing="ij"); P = np.zeros((*A.shape, 3)); P[..., ax] = sg * s[ax]; P[..., (ax + 1) % 3] = A * s[(ax + 1) % 3]; P[..., (ax + 2) % 3] = B * s[(ax + 2) % 3]
             q = np.clip(P, -(s - r), s - r); d = P - q; l = np.linalg.norm(d, axis=2, keepdims=True); N = d / np.maximum(l, 1e-9); P = q + N * r
             if rot is not None: P = P @ rot.T; N = N @ rot.T
             m = A.shape[0]; i, j = np.meshgrid(np.arange(m - 1), np.arange(m - 1), indexing="ij"); i, j = i.ravel(), j.ravel(); I = lambda x, y: x * m + y

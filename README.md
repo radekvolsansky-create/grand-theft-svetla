@@ -18,7 +18,7 @@ git clone --depth 1 --single-branch --branch pro-vyvojare https://github.com/rad
 
 | Složka | Obsah |
 |---|---|
-| `auta/fbx`, `auta/glb` | 5 kreslených aut, 13 aut do provozu, 2 realistická auta (i odlehčená, `_lehky`) |
+| `auta/fbx`, `auta/glb` | 5 kreslených aut, 13 aut do provozu, 3 realistická auta (sedan, kabriolet, kupé) (i odlehčená, `_lehky`) |
 | `generator_aut` | Python + Blender: auta vymodelovaná kódem podle fotek |
 | `kod_godot/jizda` | fyzika auta, drift, nitro, tuning, závody, kamera, soupeři |
 | `kod_godot/sit` | hraní po síti bez vlastního serveru (MQTT) a v místní síti |
@@ -42,9 +42,9 @@ Kód je ukázka vytržená z větší hry. Sám o sobě se nespustí, slouží j
 
 Potřebuje `pip install bpy triangle shapely scipy trimesh`. Cesty ve skriptech (`/home/claude/...`) si uprav a obrázek oblohy si dodej vlastní (HDR z Poly Haven).
 
-1. `shape.py` / `shape_e46.py`: tvar celé karoserie jako jedna matematická plocha. Tady se mění obrys, střecha a prolisy.
+1. `shape.py` / `shape_e46.py` / `shape_gt.py`: tvar celé karoserie jako jedna matematická plocha. Tady se mění obrys, střecha a prolisy.
 2. `build.py`: nástroje na vyřezání dílů karoserie se skutečnými spárami.
-3. `car.py` / `car_e46.py`: díly, světla, maska, interiér, kola. Proměnná `Q` určuje hustotu sítě (větší = méně trojúhelníků).
+3. `car.py` / `car_e46.py` / `car_gt.py`: díly, světla, maska, interiér, kola. Proměnná `Q` určuje hustotu sítě (větší = méně trojúhelníků).
 4. `scene.py` / `scene_e46.py`: náhledy v Cycles.
 5. `export.py`: GLB.
 

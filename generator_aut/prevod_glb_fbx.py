@@ -57,7 +57,9 @@ def toon(f,name):
             b=[mathutils.Vector(x) for x in o.bound_box]; c=sum(b,mathutils.Vector())/8; o.data.transform(mathutils.Matrix.Translation(-c)); o.location=o.matrix_world@c; o.name=o.name.replace("wheel_","kolo_")
         elif o.name=="body": o.name="karoserie"
     out(name)
-A=(("superb_real.glb","sedan_realisticky",2.841,.795,.335,.065,(.8,.81,.82)),("e46_real.glb","kabriolet_realisticky",2.725,.762,.318,0,(.008,.0135,.05)))
+A=(("gt_real.glb","kupe_realisticke",2.720,.795,.343,.095,(.42,.008,.006)),("superb_real.glb","sedan_realisticky",2.841,.795,.335,.065,(.8,.81,.82)),("e46_real.glb","kabriolet_realisticky",2.725,.762,.318,0,(.008,.0135,.05)))
 for a in A: real(*a); real(a[0],a[1]+"_lehky",*a[2:],ratio=.3)
+if 1:
+  pass
 for f,n in (("moje/superb.glb","superb_kresleny"),("moje/brouk.glb","brouk_kresleny"),("moje/shelby.glb","mustang_kresleny"),("moje/torino.glb","torino_kresleny"),("moje/touran.glb","touran_kresleny")): toon(f,n)
 for n in "ambulance hatchback muscle muscle2 pickup police police_suv roadster sedan sports suv taxi van".split(): toon("mesto/"+n+".glb","mesto_"+n)
