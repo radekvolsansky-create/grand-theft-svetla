@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 68,
- "name": "4.0.1 Isis",
- "note": "Plynulejší hraní spolu přes hotspot, opravené domy na Staroměstském náměstí",
+ "version": 69,
+ "name": "4.1 Khonsu",
+ "note": "zkouška nejvyšší grafiky v Přísece (Nastavení, Vzhled světa: nejvyšší)",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_68_patch.pck.0",
-    "pc_68_patch.pck.1",
-    "pc_68_patch.pck.2"
+    "pc_69_patch.pck.0",
+    "pc_69_patch.pck.1",
+    "pc_69_patch.pck.2",
+    "pc_69_patch.pck.3"
    ],
-   "size": 267378368,
-   "sha256": "64f260a62a5cba6caad29776eb766f2fbe03d7e8f3fb15bb1fb2124c697cc492"
+   "size": 339400672,
+   "sha256": "32bb2dbb138daf8a2a068f90ad849b1846918fc2cbd2ec434b9508efad537371"
   }
  },
  "android": {
@@ -35,12 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_68_patch.pck.0",
-    "android_68_patch.pck.1",
-    "android_68_patch.pck.2"
+    "android_69_patch.pck.0",
+    "android_69_patch.pck.1",
+    "android_69_patch.pck.2",
+    "android_69_patch.pck.3"
    ],
-   "size": 267378368,
-   "sha256": "64f260a62a5cba6caad29776eb766f2fbe03d7e8f3fb15bb1fb2124c697cc492"
+   "size": 339400672,
+   "sha256": "7978858f9b236acbe6b8dbc5f99b0299e93e9b9982c5d8fb49fbde08e6288543"
   }
  }
 }
