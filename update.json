@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 75,
- "name": "4.4 Selket",
- "note": "Superb a BMW jako skutečná auta v nejvyšším vzhledu světa, zapamatování úprav Superbu",
+ "version": 76,
+ "name": "4.5 Selket",
+ "note": "Nový Superb a BMW i v kreslené verzi",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_75_patch.pck.0",
-    "pc_75_patch.pck.1",
-    "pc_75_patch.pck.2",
-    "pc_75_patch.pck.3"
+    "pc_76_patch.pck.0",
+    "pc_76_patch.pck.1",
+    "pc_76_patch.pck.2",
+    "pc_76_patch.pck.3"
    ],
-   "size": 355223328,
-   "sha256": "7636f10d9086e4af314dabbc0301512e7de4494a8af16fb033b2892622aa2756"
+   "size": 357252032,
+   "sha256": "7f4f7314aba5fa67892aa96407a18c505bb1b37664a996fd5c46b16dc47dd004"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_75_patch.pck.0",
-    "android_75_patch.pck.1",
-    "android_75_patch.pck.2",
-    "android_75_patch.pck.3"
+    "android_76_patch.pck.0",
+    "android_76_patch.pck.1",
+    "android_76_patch.pck.2",
+    "android_76_patch.pck.3"
    ],
-   "size": 355223328,
-   "sha256": "95bcec5f16662ac1528089626bf18865f868fddb6786210d6150b7f21bd8ea7a"
+   "size": 357252032,
+   "sha256": "68992c9116dc479d00e2165b8af3577d9b989aaa8eb4ab0836550720d661f5fe"
   }
  }
 }
