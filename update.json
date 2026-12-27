@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 84,
- "name": "4.9.1 Heket",
- "note": "Tuning i pro Tatru, míchačku a kamion, na velké točně před dílnou. U velkých aut je kamera výš.",
+ "version": 85,
+ "name": "5.0 Hathor",
+ "note": "ZŠ Lánecká plná her pro nejmenší: 15 tříd s kočičkou Stelínou a pejskem Sebínem – vaření, malování, pexeso, doktor, nehtové studio, písmenka, počítání, hudba a další",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,14 @@
   },
   "patch": {
    "parts": [
-    "pc_84_patch.pck.0",
-    "pc_84_patch.pck.1",
-    "pc_84_patch.pck.2",
-    "pc_84_patch.pck.3"
+    "pc_85_patch.pck.0",
+    "pc_85_patch.pck.1",
+    "pc_85_patch.pck.2",
+    "pc_85_patch.pck.3",
+    "pc_85_patch.pck.4"
    ],
-   "size": 373188640,
-   "sha256": "e4b2e320fce556fb73ac0276bbd1f2466ef66df22cb42136585000d5fd2d2a00"
+   "size": 389028864,
+   "sha256": "68a0096286667a05adcb1f7288a0d5181e9ff466126c4cd56376f244421ffab9"
   }
  },
  "android": {
@@ -36,13 +37,14 @@
   },
   "patch": {
    "parts": [
-    "android_84_patch.pck.0",
-    "android_84_patch.pck.1",
-    "android_84_patch.pck.2",
-    "android_84_patch.pck.3"
+    "android_85_patch.pck.0",
+    "android_85_patch.pck.1",
+    "android_85_patch.pck.2",
+    "android_85_patch.pck.3",
+    "android_85_patch.pck.4"
    ],
-   "size": 373188640,
-   "sha256": "e339b7a8d725802e42e6bd5bfc91e63f232c0864d4873772c0bbc53d519d1dc9"
+   "size": 389028864,
+   "sha256": "af2259530cdc4f6c231b54ca0cb046f2d7441b96472013e38ceff55f655083ce"
   }
  }
 }
