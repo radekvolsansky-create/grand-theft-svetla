@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 86,
- "name": "5.1 Hathor",
- "note": "Jízda autem do kopců (4 krajiny, mince, benzín, vylepšování), hezčí budova školy, opravy vaření, stavění a omalovánek, lehčí balíček",
+ "version": 87,
+ "name": "5.1.1 Hathor",
+ "note": "Nehtové studio: nová ruka, 28 obrázků na nehty, čtyři prstýnky",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_86_patch.pck.0",
-    "pc_86_patch.pck.1",
-    "pc_86_patch.pck.2",
-    "pc_86_patch.pck.3"
+    "pc_87_patch.pck.0",
+    "pc_87_patch.pck.1",
+    "pc_87_patch.pck.2",
+    "pc_87_patch.pck.3"
    ],
-   "size": 291993152,
-   "sha256": "0b363b0bdce3ade382bccff1c25d2070273173a01f86345be59867f1d9c82946"
+   "size": 291971680,
+   "sha256": "d683dda49ef4e9f5566dc2678d93e176377a747a059a69e1be29f5c067f6ea80"
   }
  },
  "android": {
@@ -36,13 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_86_patch.pck.0",
-    "android_86_patch.pck.1",
-    "android_86_patch.pck.2",
-    "android_86_patch.pck.3"
+    "android_87_patch.pck.0",
+    "android_87_patch.pck.1",
+    "android_87_patch.pck.2",
+    "android_87_patch.pck.3"
    ],
-   "size": 291993152,
-   "sha256": "0b363b0bdce3ade382bccff1c25d2070273173a01f86345be59867f1d9c82946"
+   "size": 291971680,
+   "sha256": "d683dda49ef4e9f5566dc2678d93e176377a747a059a69e1be29f5c067f6ea80"
   }
  }
 }
