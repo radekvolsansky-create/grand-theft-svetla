@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 90,
- "name": "5.3 Hathor",
- "note": "Škola má dva domy a 27 her: zahrádka, statek, oblékání, obchod, úklid, dobrou noc a šest Montessori tříd. Staré třídy jsou hezčí a je v nich mnohem víc.",
+ "version": 91,
+ "name": "5.4 Hathor",
+ "note": "Opravené mapy, nové oči, texty v angličtině, plynulejší pohyb, rychlejší kreslení, míchané pexeso",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_90_patch.pck.0",
-    "pc_90_patch.pck.1",
-    "pc_90_patch.pck.2"
+    "pc_91_patch.pck.0",
+    "pc_91_patch.pck.1",
+    "pc_91_patch.pck.2"
    ],
-   "size": 248529504,
-   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
+   "size": 262146048,
+   "sha256": "cef669ebe3cae268ad859f9b6b938726cee374b8b397813568bdc9a04a79b040"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_90_patch.pck.0",
-    "android_90_patch.pck.1",
-    "android_90_patch.pck.2"
+    "android_91_patch.pck.0",
+    "android_91_patch.pck.1",
+    "android_91_patch.pck.2"
    ],
-   "size": 248529504,
-   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
+   "size": 262146048,
+   "sha256": "cef669ebe3cae268ad859f9b6b938726cee374b8b397813568bdc9a04a79b040"
   }
  }
 }
