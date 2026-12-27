@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 89,
- "name": "5.2.1 Hathor",
- "note": "Před ZŠ Lánecká vítají děti Stelína a Sebín jako 3D postavičky",
+ "version": 90,
+ "name": "5.3 Hathor",
+ "note": "Škola má dva domy a 27 her: zahrádka, statek, oblékání, obchod, úklid, dobrou noc a šest Montessori tříd. Staré třídy jsou hezčí a je v nich mnohem víc.",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_89_patch.pck.0",
-    "pc_89_patch.pck.1",
-    "pc_89_patch.pck.2"
+    "pc_90_patch.pck.0",
+    "pc_90_patch.pck.1",
+    "pc_90_patch.pck.2"
    ],
-   "size": 207124448,
-   "sha256": "2a597d3427d408f10c69cff8632ba01bbe242e548f22bc66091fb7cacc47405b"
+   "size": 248529504,
+   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_89_patch.pck.0",
-    "android_89_patch.pck.1",
-    "android_89_patch.pck.2"
+    "android_90_patch.pck.0",
+    "android_90_patch.pck.1",
+    "android_90_patch.pck.2"
    ],
-   "size": 207124448,
-   "sha256": "2a597d3427d408f10c69cff8632ba01bbe242e548f22bc66091fb7cacc47405b"
+   "size": 248529504,
+   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
   }
  }
 }
