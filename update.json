@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 87,
- "name": "5.1.1 Hathor",
- "note": "Nehtové studio: nová ruka, 28 obrázků na nehty, čtyři prstýnky",
+ "version": 88,
+ "name": "5.2 Hathor",
+ "note": "Nové obrázky v menu, zvířátkům nechutná cibule, větší spotřeba ve školní jízdě, velká Praha zatím odložená – hra je o třetinu menší",
  "pc": {
   "full": {
    "parts": [
@@ -15,13 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_87_patch.pck.0",
-    "pc_87_patch.pck.1",
-    "pc_87_patch.pck.2",
-    "pc_87_patch.pck.3"
+    "pc_88_patch.pck.0",
+    "pc_88_patch.pck.1",
+    "pc_88_patch.pck.2"
    ],
-   "size": 291971680,
-   "sha256": "d683dda49ef4e9f5566dc2678d93e176377a747a059a69e1be29f5c067f6ea80"
+   "size": 206391328,
+   "sha256": "7d727dcb77de3a9cc96011226b421baea46c76d15ee90b089a5dd4b33bb7ae71"
   }
  },
  "android": {
@@ -36,13 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_87_patch.pck.0",
-    "android_87_patch.pck.1",
-    "android_87_patch.pck.2",
-    "android_87_patch.pck.3"
+    "android_88_patch.pck.0",
+    "android_88_patch.pck.1",
+    "android_88_patch.pck.2"
    ],
-   "size": 291971680,
-   "sha256": "d683dda49ef4e9f5566dc2678d93e176377a747a059a69e1be29f5c067f6ea80"
+   "size": 206391328,
+   "sha256": "7d727dcb77de3a9cc96011226b421baea46c76d15ee90b089a5dd4b33bb7ae71"
   }
  }
 }
