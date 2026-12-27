@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 85,
- "name": "5.0 Hathor",
- "note": "ZŠ Lánecká plná her pro nejmenší: 15 tříd s kočičkou Stelínou a pejskem Sebínem – vaření, malování, pexeso, doktor, nehtové studio, písmenka, počítání, hudba a další",
+ "version": 86,
+ "name": "5.1 Hathor",
+ "note": "Jízda autem do kopců (4 krajiny, mince, benzín, vylepšování), hezčí budova školy, opravy vaření, stavění a omalovánek, lehčí balíček",
  "pc": {
   "full": {
    "parts": [
@@ -15,14 +15,13 @@
   },
   "patch": {
    "parts": [
-    "pc_85_patch.pck.0",
-    "pc_85_patch.pck.1",
-    "pc_85_patch.pck.2",
-    "pc_85_patch.pck.3",
-    "pc_85_patch.pck.4"
+    "pc_86_patch.pck.0",
+    "pc_86_patch.pck.1",
+    "pc_86_patch.pck.2",
+    "pc_86_patch.pck.3"
    ],
-   "size": 389028864,
-   "sha256": "68a0096286667a05adcb1f7288a0d5181e9ff466126c4cd56376f244421ffab9"
+   "size": 291993152,
+   "sha256": "0b363b0bdce3ade382bccff1c25d2070273173a01f86345be59867f1d9c82946"
   }
  },
  "android": {
@@ -37,14 +36,13 @@
   },
   "patch": {
    "parts": [
-    "android_85_patch.pck.0",
-    "android_85_patch.pck.1",
-    "android_85_patch.pck.2",
-    "android_85_patch.pck.3",
-    "android_85_patch.pck.4"
+    "android_86_patch.pck.0",
+    "android_86_patch.pck.1",
+    "android_86_patch.pck.2",
+    "android_86_patch.pck.3"
    ],
-   "size": 389028864,
-   "sha256": "af2259530cdc4f6c231b54ca0cb046f2d7441b96472013e38ceff55f655083ce"
+   "size": 291993152,
+   "sha256": "0b363b0bdce3ade382bccff1c25d2070273173a01f86345be59867f1d9c82946"
   }
  }
 }
