@@ -9,7 +9,7 @@ Kreslená hra s otevřeným světem pro děti i jejich táty. Světlá nad Sáza
 | ![Motokáry](obrazky/motokary.jpg) | ![Dům s bazénem](obrazky/phuket_dum.jpg) | ![Sloní domov](obrazky/phuket_sloni.jpg) |
 | Motokáry a drift | Dům s bazénem | Sloní domov |
 
-**Aktuální verze: 5.2 Hathor** (27. 12. 2026)
+**Aktuální verze: 5.2.1 Hathor** (27. 12. 2026)
 
 ## Stáhnout
 
@@ -63,6 +63,7 @@ Funguje i ovladač (PlayStation, Xbox, Steam Deck).
 
 ## Co je nového
 
+- **5.2.1 Hathor** – před školou vítají děti Stelína a Sebín jako 3D postavičky
 - **5.2 Hathor** – nové obrázky míst v menu, zvířátkům nechutná cibule, menší stahování; velká mapa Prahy je zatím odložená, hraje se na té menší
 - **5.1.1 Hathor** – nehtové studio: nová ruka, 28 obrázků na nehty a čtyři prstýnky
 - **5.1 Hathor** – jízda autem do kopců ve školních hrách (louka, poušť, sníh a Měsíc, mince, benzín a vylepšování auta), nová budova školy, opravy vaření, stavění a omalovánek, menší stahování; realistický vzhled je do dokončení odložený
