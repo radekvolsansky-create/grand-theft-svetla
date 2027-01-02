@@ -1,8 +1,8 @@
 {
  "base": "1.0",
- "version": 92,
- "name": "5.3 Hathor",
- "note": "Návrat k verzi 5.3",
+ "version": 93,
+ "name": "5.3.1 Hathor",
+ "note": "Dům v Thajsku podle skutečnosti",
  "pc": {
   "full": {
    "parts": [
@@ -15,12 +15,12 @@
   },
   "patch": {
    "parts": [
-    "pc_90_patch.pck.0",
-    "pc_90_patch.pck.1",
-    "pc_90_patch.pck.2"
+    "pc_93_patch.pck.0",
+    "pc_93_patch.pck.1",
+    "pc_93_patch.pck.2"
    ],
-   "size": 248529504,
-   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
+   "size": 248605504,
+   "sha256": "fc23acc7de4724f48b35a003b46e8f04b0ba89f3dc82308254743432418b4142"
   }
  },
  "android": {
@@ -35,12 +35,12 @@
   },
   "patch": {
    "parts": [
-    "android_90_patch.pck.0",
-    "android_90_patch.pck.1",
-    "android_90_patch.pck.2"
+    "android_93_patch.pck.0",
+    "android_93_patch.pck.1",
+    "android_93_patch.pck.2"
    ],
-   "size": 248529504,
-   "sha256": "9cc2446563e86c5389b4d54e6a67894a81f6435370083294d470d0dea4d9743f"
+   "size": 248605504,
+   "sha256": "fc23acc7de4724f48b35a003b46e8f04b0ba89f3dc82308254743432418b4142"
   }
  }
 }
